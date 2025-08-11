@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.netology.appium.Ui_automatorAppium" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-08-11T06:05:34" hostname="WIN11" time="7.375">
+  <properties/>
+  <testcase name="TestNewActivity()" classname="org.netology.appium.Ui_automatorAppium" time="5.365"/>
+  <testcase name="TestEmptyText()" classname="org.netology.appium.Ui_automatorAppium" time="2.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[авг. 11, 2025 11:05:34 AM io.appium.java_client.remote.AppiumCommandExecutor$1 lambda$0
+INFO: Detected dialect: W3C
+]]></system-err>
+</testsuite>
